@@ -1,13 +1,11 @@
 import { Html, Head, Main, NextScript } from "next/document";
-import Footer from "@/components/footer";
-import Header from "@/components/header";
 
 export default function Document() {
   return (
     <Html lang="en">
       <Head />
-      <body className="antialiased bg-slate-50">
-        <div className="max-w-2xl lg:max-w-xl mx-auto">
+      <body className="antialiased selection:bg-blue-600 selection:text-white">
+        <div className="max-w-3xl mx-auto px-5 sm:px-8">
           <Main />
         </div>
         <NextScript />

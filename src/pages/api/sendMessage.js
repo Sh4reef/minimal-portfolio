@@ -64,7 +64,7 @@ export default async function handler(req, res) {
       timestamp: new Date().getTime(),
     });
 
-    if (decodedToken.email !== "sh4r33f@icloud.com") {
+    if (!["sh4r33f@icloud.com", "me@syarifd.com"].includes(decodedToken.email)) {
       sendMessage(`You got a message from ${decodedToken.email}: ${content}`);
     }
 
